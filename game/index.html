@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pip and the Midnight Lanterns</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="scene" width="1280" height="800"></canvas>
+  <div id="title-bar">
+    <h1>Pip and the Midnight Lanterns</h1>
+    <p>A point-and-click tale of one damp wick and a sky full of wishes</p>
+  </div>
+  <div id="hint">Click a glowing hotspot — or press Tab, then Enter. Keys 1–3 pick an inventory item, Esc puts it away.</div>
+  <div id="objective">Goal: wake the Grand Lantern before midnight</div>
+  <div id="hotspots"></div>
+  <div id="dialogue" aria-live="polite">
+    <div class="speaker">Pip</div>
+    <div class="line">Midnight is coming, and the Grand Lantern still sleeps. Bram will know what to do — he always does.</div>
+  </div>
+  <div id="inventory"><span class="label">Satchel</span></div>
+  <div id="cursor-label"></div>
+</div>
+<script type="module" src="main.js"></script>
+</body>
+</html>
